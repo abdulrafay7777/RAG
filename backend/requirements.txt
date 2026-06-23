@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic-settings
+sse-starlette
+langchain-core
+langchain-google-genai
+langchain-community
+chromadb
+langgraph
+beautifulsoup4
+python-dotenv
+langchain-text-splitters
+crawl4ai
